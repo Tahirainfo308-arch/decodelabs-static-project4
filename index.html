@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Frontend Development – Project 4 | DecodeLabs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="nav-brand">Decode<span>Labs</span></a>
+  <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#overview">Overview</a></li>
+    <li><a href="#ipo">Pipeline</a></li>
+    <li><a href="#phases">Phases</a></li>
+    <li><a href="#regex">Regex</a></li>
+    <li><a href="#form">Live Form</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light theme">
+      <span class="theme-icon">☀️</span>
+    </button>
+    <span class="nav-badge">Batch 2026</span>
+  </div>
+</nav>
+
+<!-- MOBILE MENU OVERLAY -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-eyebrow">Project 4 — Industrial Training Kit</div>
+  <h1>Frontend<br><span class="hero-accent">Development</span></h1>
+  <p class="hero-sub">Form Design &amp; Validation Architecture</p>
+  <p class="hero-desc">
+    Step into the role of a Frontend Engineer at DecodeLabs. This is your Optional Mastery Phase —
+    engineering Data Integrity and User Experience through pure programmatic architecture.
+  </p>
+  <div class="hero-cta-row">
+    <a href="#form" class="btn-primary">Try Live Form ↓</a>
+    <a href="#ipo" class="btn-outline">Explore the IPO Model</a>
+  </div>
+  <div class="hero-stats">
+    <div class="hero-stat"><span class="stat-num">4</span><span class="stat-label">Core Phases</span></div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat"><span class="stat-num">6</span><span class="stat-label">Regex Scanners</span></div>
+    <div class="hero-stat-divider"></div>
+    <div class="hero-stat"><span class="stat-num">3</span><span class="stat-label">ARIA Attributes</span></div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section id="overview" class="section-pad">
+  <div class="container">
+    <div class="welcome-grid">
+      <div class="welcome-text">
+        <span class="section-label">Welcome to the Team</span>
+        <h2 class="section-title">Engineering the<br>Architecture of Trust</h2>
+        <p class="section-desc">
+          A form is not merely a collection of input boxes. It is your application's primary defense mechanism
+          and a critical user experience frontier. Project 4 teaches you to build forms that are semantically
+          correct, validation-hardened, and fully accessible.
+        </p>
+        <p class="section-subdesc">
+          Since this is an optional milestone, you can choose to claim your certificate now — or complete
+          this task to prove you can secure user input and guide users through complex interactions,
+          demonstrating your ability to manage state and validation logic through pure programmatic architecture.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Form Handling</span>
+          <span class="tag blue">Input Validation</span>
+          <span class="tag amber">JavaScript Logic</span>
+          <span class="tag">ARIA Accessibility</span>
+          <span class="tag red">Regex Patterns</span>
+        </div>
+      </div>
+
+      <div class="welcome-card">
+        <span class="section-label">Key Requirements</span>
+        <h3 class="card-title">What You Will Build</h3>
+        <ul class="req-list">
+          <li><span class="req-check">✓</span>Semantic HTML input fields — name, email, phone, password, confirm password</li>
+          <li><span class="req-check">✓</span>Real-time error and success messages with dynamic DOM injection</li>
+          <li><span class="req-check">✓</span>Custom JavaScript validation logic using Regex pattern matching</li>
+          <li><span class="req-check">✓</span>event.preventDefault() to stop browser default form refresh</li>
+          <li><span class="req-check">✓</span>ARIA attributes for full screen-reader accessibility</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- IPO PIPELINE -->
+<section class="ipo-section section-pad" id="ipo">
+  <div class="container">
+    <span class="section-label">The Frontline of Application Security</span>
+    <h2 class="section-title light-title">The Input-Process-Output (IPO) Pipeline</h2>
+    <p class="section-desc light-desc">
+      We engineer the form checkpoint using the IPO model — a three-stage pipeline
+      that ensures every payload is inspected before it moves forward.
+    </p>
+
+    <div class="ipo-pipeline">
+      <div class="ipo-stage">
+        <div class="ipo-icon ipo-input">⬛</div>
+        <p class="ipo-stage-num">Stage 01</p>
+        <p class="ipo-stage-title input-color">Input</p>
+        <p class="ipo-stage-role">The Structure</p>
+        <p class="ipo-stage-desc">
+          The semantic HTML facility where raw data ingress takes place via
+          properly tagged <code class="inline-code">&lt;input&gt;</code> elements.
+        </p>
+      </div>
+
+      <div class="ipo-arrow">→</div>
+
+      <div class="ipo-stage">
+        <div class="ipo-icon ipo-process">⚙</div>
+        <p class="ipo-stage-num">Stage 02</p>
+        <p class="ipo-stage-title process-color">Process</p>
+        <p class="ipo-stage-role">The Gatekeeper</p>
+        <p class="ipo-stage-desc">
+          JavaScript and Regex logic gates inspect the payload. Invalid data
+          is rejected; valid data passes through the validation engine.
+        </p>
+      </div>
+
+      <div class="ipo-arrow">→</div>
+
+      <div class="ipo-stage">
+        <div class="ipo-icon ipo-output">✓</div>
+        <p class="ipo-stage-num">Stage 03</p>
+        <p class="ipo-stage-title output-color">Output</p>
+        <p class="ipo-stage-role">The Communicator</p>
+        <p class="ipo-stage-desc">
+          Dynamic UI and ARIA systems guide the user — blocking invalid payloads
+          or packaging approved data as a JSON object for transmission.
+        </p>
+      </div>
+    </div>
+
+    <div class="ipo-cards-bottom">
+      <div class="ipo-mini-card">
+        <h4>&lt;form&gt; &amp; &lt;input&gt;</h4>
+        <p>Semantic HTML provides the containment perimeter and designated data drop-zones. Using random &lt;div&gt; tags is a structural failure.</p>
+      </div>
+      <div class="ipo-mini-card">
+        <h4>Regex + JS Logic</h4>
+        <p>The specialized pattern matching unit. Handles complex formats like strict passwords and email syntax that HTML5 alone cannot inspect.</p>
+      </div>
+      <div class="ipo-mini-card">
+        <h4>Dynamic UI Feedback</h4>
+        <p>Error messages injected into the DOM in real-time. Relying on color alone is insufficient — precise textual feedback is required.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 PHASES -->
+<section id="phases" class="section-pad">
+  <div class="container">
+    <span class="section-label">Build Architecture</span>
+    <h2 class="section-title">Three Engineering Phases</h2>
+    <p class="section-desc">
+      Every production-grade form is built in three distinct phases, each with clear responsibilities
+      in the validation engine.
+    </p>
+
+    <div class="phases-grid">
+      <!-- Phase 1 -->
+      <div class="phase-card phase-1">
+        <p class="phase-number">Phase 01</p>
+        <h3>The Semantic Skeleton</h3>
+        <p>
+          The architecture begins with strict structural integrity. Using proper semantic tags is mandatory
+          for both accessibility and foundational functionality. Using random &lt;div&gt; tags for data
+          entry is a structural failure.
+        </p>
+        <p class="phase-meta">
+          Core elements: <strong>&lt;form&gt;</strong> (containment perimeter) •
+          <strong>&lt;label&gt;</strong> (descriptive signage) •
+          <strong>&lt;input&gt;</strong> (designated drop-zones) •
+          <strong>&lt;button type="submit"&gt;</strong> (execution trigger)
+        </p>
+        <div class="code-block">
+<span class="kw">&lt;form</span> <span class="str">id</span>=<span class="str">"signupForm"</span> <span class="str">novalidate</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;label</span> <span class="str">for</span>=<span class="str">"email"</span><span class="kw">&gt;</span>Email<span class="kw">&lt;/label&gt;</span>
+  <span class="kw">&lt;input</span> <span class="str">type</span>=<span class="str">"email"</span>
+         <span class="str">id</span>=<span class="str">"email"</span>
+         <span class="str">required</span>
+         <span class="str">aria-describedby</span>=<span class="str">"email-error"</span><span class="kw">&gt;</span>
+  <span class="kw">&lt;span</span> <span class="str">id</span>=<span class="str">"email-error"</span>
+         <span class="str">aria-live</span>=<span class="str">"polite"</span><span class="kw">&gt;&lt;/span&gt;</span>
+  <span class="kw">&lt;button</span> <span class="str">type</span>=<span class="str">"submit"</span><span class="kw">&gt;</span>Submit<span class="kw">&lt;/button&gt;</span>
+<span class="kw">&lt;/form&gt;</span></div>
+      </div>
+
+      <!-- Phase 2 -->
+      <div class="phase-card phase-2">
+        <p class="phase-number">Phase 02</p>
+        <h3>The Default Threat</h3>
+        <p>
+          A critical challenge in frontend architecture is managing the browser's default submission
+          behavior. Clicking "Submit" triggers an HTTP request that instantly refreshes the webpage,
+          bypassing your custom validation logic entirely.
+        </p>
+        <p class="phase-meta">
+          Implementation checklist: Add listener to the submit event • Capture the event object •
+          Call <strong>event.preventDefault()</strong> • Execute validation logic safely in browser memory.
+        </p>
+        <div class="code-block">
+<span class="kw">const</span> form = <span class="fn">document</span>.<span class="fn">getElementById</span>(<span class="str">'signupForm'</span>);
+
+form.<span class="fn">addEventListener</span>(<span class="str">'submit'</span>, (event) <span class="kw">=&gt;</span> {
+  <span class="cm">// STOP the memory wipe</span>
+  event.<span class="fn">preventDefault</span>();
+
+  <span class="cm">// Now validate safely</span>
+  <span class="kw">if</span> (<span class="fn">validateForm</span>()) {
+    <span class="fn">submitData</span>();
+  }
+});</div>
+      </div>
+
+      <!-- Phase 3 -->
+      <div class="phase-card phase-3">
+        <p class="phase-number">Phase 03</p>
+        <h3>The Communicator</h3>
+        <p>
+          The final phase determines the system's response. If data passes all logic gates, it is packaged
+          as JSON and transmitted. If data fails, the engine must dynamically render visual feedback.
+          The goal is to provide an actionable, highly visible path to correction.
+        </p>
+        <p class="phase-meta">
+          Rejected payload: Block submission • Inject error message • Set aria-invalid="true" •
+          Approved payload: Package as JSON • Render success state.
+        </p>
+        <div class="code-block">
+<span class="kw">function</span> <span class="fn">showError</span>(inputId, msg) {
+  <span class="kw">const</span> input = <span class="fn">document</span>.<span class="fn">getElementById</span>(inputId);
+  <span class="kw">const</span> errEl = <span class="fn">document</span>.<span class="fn">getElementById</span>(inputId + <span class="str">'-error'</span>);
+
+  input.<span class="fn">classList</span>.<span class="fn">add</span>(<span class="str">'is-invalid'</span>);
+  input.<span class="fn">setAttribute</span>(<span class="str">'aria-invalid'</span>, <span class="str">'true'</span>);
+  errEl.textContent = msg;
+}</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="table-section section-pad">
+  <div class="container">
+    <span class="section-label">Choosing the Right Inspector</span>
+    <h2 class="section-title">HTML5 vs. JavaScript Validation</h2>
+    <p class="section-desc">
+      HTML5 provides the baseline perimeter defense. Custom JavaScript provides the advanced,
+      intelligent inspection required for production-grade applications.
+    </p>
+
+    <div class="table-wrapper">
+      <table>
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>HTML5 Constraint API</th>
+            <th>Custom JavaScript Validation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Implementation Speed</td>
+            <td>
+              <span class="badge-good">✓ Instant</span><br>
+              <span class="table-note">Built directly into the DOM structure.</span>
+            </td>
+            <td>
+              <span class="badge-warn">Manual setup</span><br>
+              <span class="table-note">Requires event listeners and logic writing.</span>
+            </td>
+          </tr>
+          <tr>
+            <td>Error Customization</td>
+            <td>
+              <span class="badge-warn">⚠ Poor</span><br>
+              <span class="table-note">Dependent on browser locale, un-stylable bubbles.</span>
+            </td>
+            <td>
+              <span class="badge-good">✓ Complete control</span><br>
+              <span class="table-note">Allows branded, perfectly placed dynamic UI feedback.</span>
+            </td>
+          </tr>
+          <tr>
+            <td>Complex Logic</td>
+            <td>
+              <span class="badge-warn">Limited</span><br>
+              <span class="table-note">Cannot cross-reference fields natively.</span>
+            </td>
+            <td>
+              <span class="badge-good">✓ Infinite</span><br>
+              <span class="table-note">Easily handles rules like "Confirm Password must match Password".</span>
+            </td>
+          </tr>
+          <tr>
+            <td>Accessibility Control</td>
+            <td>
+              <span class="badge-warn">Rigid</span><br>
+              <span class="table-note">Handled natively by browser, but inflexible.</span>
+            </td>
+            <td>
+              <span class="badge-good">✓ Precise</span><br>
+              <span class="table-note">Manual ARIA management allows exact screen-reader timing.</span>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- REGEX -->
+<section class="regex-section section-pad" id="regex">
+  <div class="container">
+    <span class="section-label">Pattern Matching Unit</span>
+    <h2 class="section-title">The Regex Inspector</h2>
+    <p class="section-desc">
+      Regular Expressions (Regex) act as the specialized ID scanner at your checkpoint, ensuring
+      that complex data formats — like strict passwords or email addresses — conform exactly
+      to required architectural patterns before moving forward.
+    </p>
+
+    <div class="regex-cards">
+      <div class="regex-card">
+        <div class="regex-card-icon rci-green">A↑</div>
+        <h4>Uppercase Scanner</h4>
+        <p>Must contain at least one uppercase letter.</p>
+        <code>(?=.*?[A-Z])</code>
+      </div>
+      <div class="regex-card">
+        <div class="regex-card-icon rci-blue">a↓</div>
+        <h4>Lowercase Scanner</h4>
+        <p>Must contain at least one lowercase letter.</p>
+        <code>(?=.*?[a-z])</code>
+      </div>
+      <div class="regex-card">
+        <div class="regex-card-icon rci-amber">0-9</div>
+        <h4>Digit Scanner</h4>
+        <p>Must contain at least one number.</p>
+        <code>(?=.*?[0-9])</code>
+      </div>
+      <div class="regex-card">
+        <div class="regex-card-icon rci-red">#!</div>
+        <h4>Special Char Scanner</h4>
+        <p>Must contain a symbol from the allowed set.</p>
+        <code>(?=.*?[#?!@$%^&amp;*-])</code>
+      </div>
+      <div class="regex-card">
+        <div class="regex-card-icon rci-purple">.{8}</div>
+        <h4>Length Gate</h4>
+        <p>Total string must be 8 or more characters.</p>
+        <code>.{8,}</code>
+      </div>
+      <div class="regex-card">
+        <div class="regex-card-icon rci-teal">@</div>
+        <h4>Email Syntax Check</h4>
+        <p>Validates text, @ symbol, and domain dot.</p>
+        <code>^[^\s@]+@[^\s@]+\.[^\s@]+$</code>
+      </div>
+    </div>
+
+    <div class="regex-full">
+      <p class="regex-full-label">Complete Password Policy Regex</p>
+      <p class="regex-display">
+        <span class="rp">/^</span><span class="rg">(?=.*?[A-Z])</span><span class="rb">(?=.*?[a-z])</span><span class="rg">(?=.*?[0-9])</span><span class="rb">(?=.*?[#?!@$%^&amp;*-])</span><span class="rr">.{8,}</span><span class="rp">$/</span>
+      </p>
+      <p class="regex-note">If the payload fails a single scanner, the entire regex evaluates to false.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LIVE FORM -->
+<section class="form-section section-pad" id="form">
+  <div class="container">
+    <div class="form-wrap">
+      <!-- Left info -->
+      <div class="form-info">
+        <span class="section-label">Live Demonstration</span>
+        <h2 class="section-title">The Deployed Validation Engine</h2>
+        <p class="section-desc">
+          This form implements all four phases of the synthesis architecture in real time.
+          Try submitting with invalid data to see the validation engine in action.
+        </p>
+
+        <div class="arch-card">
+          <h3 class="arch-card-title">Architecture Checklist</h3>
+          <ul class="checklist">
+            <li><span class="check-icon">1</span>Semantic &lt;form&gt; with &lt;label&gt; + &lt;input&gt; pairs</li>
+            <li><span class="check-icon">2</span>event.preventDefault() — prevents page refresh</li>
+            <li><span class="check-icon">3</span>Regex logic gates for email &amp; password pattern</li>
+            <li><span class="check-icon">4</span>Dynamic DOM injection of error / success messages</li>
+            <li><span class="check-icon">5</span>aria-invalid &amp; aria-describedby for accessibility</li>
+            <li><span class="check-icon">6</span>Cross-field validation: confirm password match</li>
+            <li><span class="check-icon">7</span>JSON payload logged on successful submission</li>
+          </ul>
+        </div>
+
+        <div class="code-block code-sm">
+<span class="cm">// Email Reality Check</span>
+<span class="kw">const</span> emailRegex = <span class="str">/^[^\s@]+@[^\s@]+\.[^\s@]+$/</span>;
+
+<span class="cm">// Strict Password Policy</span>
+<span class="kw">const</span> pwRegex = <span class="str">/^(?=.*?[A-Z])(?=.*?[a-z])</span>
+  <span class="str">(?=.*?[0-9])(?=.*?[#?!@$%^&amp;*-]).{8,}$/</span>;
+
+<span class="cm">// Syntax validates FORMAT only —</span>
+<span class="cm">// server-side check verifies inbox exists.</span></div>
+      </div>
+
+      <!-- Right form -->
+      <div class="form-card">
+        <div class="form-card-head">
+          <h3>Create Your Account</h3>
+          <p>All fields are required · DecodeLabs · Batch 2026</p>
+        </div>
+
+        <form id="decodelabsForm" novalidate>
+
+          <div class="field-group">
+            <label for="fullName">Full Name <span class="req">*</span></label>
+            <input type="text" id="fullName" placeholder="e.g. Arjun Sharma"
+              aria-describedby="fullName-error" autocomplete="name" />
+            <p class="field-hint hint-info" id="fullName-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-group">
+            <label for="emailField">Email Address <span class="req">*</span></label>
+            <input type="email" id="emailField" placeholder="you@example.com"
+              aria-describedby="emailField-error" autocomplete="email" />
+            <p class="field-hint hint-info" id="emailField-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-group">
+            <label for="phoneField">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="phoneField" placeholder="+91 98765 43210"
+              aria-describedby="phoneField-error" autocomplete="tel" />
+            <p class="field-hint hint-info" id="phoneField-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field-group">
+            <label for="roleField">Role</label>
+            <select id="roleField">
+              <option value="">Select a role...</option>
+              <option value="frontend">Frontend Developer</option>
+              <option value="fullstack">Full-Stack Developer</option>
+              <option value="ui">UI/UX Designer</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="field-group">
+            <label for="passwordField">Password <span class="req">*</span></label>
+            <input type="password" id="passwordField" placeholder="Min. 8 characters"
+              aria-describedby="passwordField-error" autocomplete="new-password" />
+            <p class="field-hint hint-info" id="passwordField-error" aria-live="polite"></p>
+            <div class="pw-req-list" id="pwReqList">
+              <span class="pw-req" id="req-upper"><span class="dot"></span>Uppercase letter</span>
+              <span class="pw-req" id="req-lower"><span class="dot"></span>Lowercase letter</span>
+              <span class="pw-req" id="req-digit"><span class="dot"></span>One number</span>
+              <span class="pw-req" id="req-special"><span class="dot"></span>Special character</span>
+              <span class="pw-req" id="req-length"><span class="dot"></span>At least 8 chars</span>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <label for="confirmField">Confirm Password <span class="req">*</span></label>
+            <input type="password" id="confirmField" placeholder="Repeat your password"
+              aria-describedby="confirmField-error" autocomplete="new-password" />
+            <p class="field-hint hint-info" id="confirmField-error" aria-live="polite"></p>
+          </div>
+
+          <div class="checkbox-row">
+            <input type="checkbox" id="agreeTerms" />
+            <label for="agreeTerms">
+              I agree to DecodeLabs' Terms of Service and Privacy Policy
+            </label>
+          </div>
+
+          <button type="submit" class="submit-btn">Submit Registration →</button>
+
+          <div class="alert-box success" id="successAlert" role="alert" aria-live="polite"></div>
+          <div class="alert-box error" id="errorAlert" role="alert" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ARIA SECTION -->
+<section id="aria" class="section-pad">
+  <div class="container">
+    <span class="section-label">The Accessibility Tether</span>
+    <h2 class="section-title">ARIA: Linking Input to Feedback</h2>
+    <p class="section-desc">
+      Custom JavaScript error messages exist as standalone DOM elements. A screen reader user cannot
+      naturally "see" the connection between an input field and the error text below it. We must
+      engineer a digital tether using ARIA attributes.
+    </p>
+
+    <div class="aria-grid">
+      <div class="aria-card">
+        <div class="aria-card-head">
+          <span class="aria-dot" style="background: var(--blue-accent);"></span>
+          <h4>aria-describedby</h4>
+        </div>
+        <p>Physically links the input field directly to the ID of the error message element, ensuring the precise error is read aloud the moment the field gains focus.</p>
+        <code class="aria-code">&lt;input aria-describedby="email-error"&gt;</code>
+      </div>
+
+      <div class="aria-card">
+        <div class="aria-card-head">
+          <span class="aria-dot" style="background: var(--red-err);"></span>
+          <h4>aria-invalid="true"</h4>
+        </div>
+        <p>Instantly alerts assistive technology that the current input violates constraints. Set programmatically when validation fails; removed on success.</p>
+        <code class="aria-code">input.setAttribute('aria-invalid', 'true');</code>
+      </div>
+
+      <div class="aria-card">
+        <div class="aria-card-head">
+          <span class="aria-dot" style="background: var(--green-ok);"></span>
+          <h4>aria-live="polite"</h4>
+        </div>
+        <p>A "polite" live region waits until the user pauses or exits the field (blur event) before announcing the change. Delivers feedback exactly when useful.</p>
+        <code class="aria-code">&lt;span aria-live="polite" id="email-error"&gt;</code>
+      </div>
+
+      <div class="aria-card">
+        <div class="aria-card-head">
+          <span class="aria-dot" style="background: var(--amber);"></span>
+          <h4>role="alert"</h4>
+        </div>
+        <p>Used on success and error summary boxes. Immediately announces to screen readers — no wait for blur or focus change. Reserved for critical state changes.</p>
+        <code class="aria-code">&lt;div role="alert" class="alert-box"&gt;</code>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SYNTHESIS -->
+<section class="synthesis-section section-pad" id="synthesis">
+  <div class="container">
+    <span class="section-label">Deployed Architecture</span>
+    <h2 class="section-title light-title">Synthesis: The Complete Engine</h2>
+    <p class="section-desc light-desc">
+      Four components assembled into a single, production-grade validation pipeline.
+    </p>
+
+    <div class="synthesis-steps">
+      <div class="synth-step">
+        <span class="synth-step-num">1</span>
+        <p class="synth-step-sub">Structure</p>
+        <h4>Semantic HTML</h4>
+        <p>Build a semantic foundation using proper tags and required attributes.</p>
+        <code>&lt;input required aria-describedby="..." /&gt;</code>
+      </div>
+
+      <div class="synth-step">
+        <span class="synth-step-num">2</span>
+        <p class="synth-step-sub">Shield</p>
+        <h4>preventDefault()</h4>
+        <p>Bind to the submit event and execute preventDefault() immediately to block memory wipe.</p>
+        <code>form.addEventListener('submit', e =&gt; { e.preventDefault(); })</code>
+      </div>
+
+      <div class="synth-step">
+        <span class="synth-step-num">3</span>
+        <p class="synth-step-sub">Scan</p>
+        <h4>Regex Logic Gates</h4>
+        <p>Pass the payload through precise mathematical pattern matchers for format validation.</p>
+        <code>const valid = regex.test(value);</code>
+      </div>
+
+      <div class="synth-step">
+        <span class="synth-step-num">4</span>
+        <p class="synth-step-sub">Communicate</p>
+        <h4>UI / ARIA Feedback</h4>
+        <p>Dynamically inject clear feedback using aria-invalid and aria-describedby for total accessibility.</p>
+        <code>errorEl.textContent = 'msg';</code>
+      </div>
+    </div>
+
+    <div class="mantra-box">
+      <p>You are not just coding a form.<br><span>You are architecting trust.</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<section class="footer-section section-pad" id="contact">
+  <div class="container">
+    <h2 class="footer-title">Thank You</h2>
+    <p class="footer-subtitle">
+      Keep designing, keep learning, and keep building the future.<br>
+      Submit all completed tasks to the portal for final verification.
+    </p>
+
+    <div class="contact-row">
+      <a href="tel:+918933006408" class="contact-chip">📞 +91 89330 06408</a>
+      <a href="mailto:decodelabs.tech@gmail.com" class="contact-chip">✉ decodelabs.tech@gmail.com</a>
+      <a href="https://www.decodelabs.tech" target="_blank" rel="noopener" class="contact-chip">🌐 www.decodelabs.tech</a>
+      <span class="contact-chip">📍 Greater Lucknow, India</span>
+    </div>
+
+    <p class="footer-bottom">
+      Frontend Development — Project 4 · Industrial Training Kit · Batch 2026 · Powered by DecodeLabs
+    </p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
